@@ -79,8 +79,7 @@ Diagrama de Atividades é um tipo de diagrama da UML (Unified Modeling Language)
 
 
 Vejamos um exemplo de diagrama de atividades da UTFPR para entrega da versão final do TCC:
-
-
+![image](https://github.com/user-attachments/assets/d71d1f64-3bfa-4e34-bee0-4b81947e26c5)
 
 Perceba que nesse diagrama temos 4 atores e ações em sequência que cada um deve realizar.
 
@@ -129,22 +128,12 @@ Padrão para nomes de tabelas e atributos.
 Tudo em inglês.
 Nomes de tabelas devem ser no plural, e ter nome que representam de maneira significativa os dados salvos
 
-Correto
+|      Correto       |  Incorreto  |
+| ------------------ | ----------- |
+|       users        |    user     |
+| product_categories | categories  |
 
-Incorreto
-
-users
-
-user
-
-product_categories
-
-categories
-
-
-Chaves primárias
-
-Deve ser nomeada somente como id
+Chaves primárias: Deve ser nomeada somente como id
 
 Chaves estrangeiras
 
@@ -155,22 +144,20 @@ Nesta etapa, a equipe deve entregar o sistema funcional, com todas as suas princ
 
 A entrega será dividida em 6 etapas, que incluem:
 
-Área administrativa e área do usuário, com funcionalidades de login e logout;
-CRUD completo do sistema (Create, Read, Update, Delete);
-Implementação de uma relação 1xN entre entidades;
-Implementação de uma relação NxN entre entidades;
-Upload de imagem para a aplicação;
-Uso de Ajax para melhorar a interatividade da interface.
+- Área administrativa e área do usuário, com funcionalidades de login e logout;
+- CRUD completo do sistema (Create, Read, Update, Delete);
+- Implementação de uma relação 1xN entre entidades;
+- Implementação de uma relação NxN entre entidades;
+- Upload de imagem para a aplicação;
+- Uso de Ajax para melhorar a interatividade da interface.
+
 Para cada uma dessas etapas, o aluno deve produzir um vídeo explicativo e disponibilizá-lo no wiki do repositório. O vídeo deve abordar os seguintes pontos:
 
-Apresentação da funcionalidade: Descrever o objetivo da funcionalidade e sua importância dentro do sistema.
-Demonstração prática no sistema: Mostrar passo a passo como a funcionalidade funciona na aplicação, incluindo validações e mensagens de erro ou sucesso.
-Exposição do código: Apresentar e explicar todo o código responsável pelo funcionamento da funcionalidade.
-Testes realizados: Demonstrar os testes desenvolvidos, mostrando como cada funcionalidade foi testada para garantir seu correto funcionamento.
-⇒ O que devo entregar:
+1. Apresentação da funcionalidade: Descrever o objetivo da funcionalidade e sua importância dentro do sistema.
+2. Demonstração prática no sistema: Mostrar passo a passo como a funcionalidade funciona na aplicação, incluindo validações e mensagens de erro ou sucesso.
+3. Exposição do código: Apresentar e explicar todo o código responsável pelo funcionamento da funcionalidade.
+4. Testes realizados: Demonstrar os testes desenvolvidos, mostrando como cada funcionalidade foi testada para garantir seu correto funcionamento.
 
-Vídeo explicativo disponibilizado no Wiki do repositório
+⇒ **O que devo entregar:** Vídeo explicativo disponibilizado no Wiki do repositório
 
-⇒ Avaliação:
-
-Cumprimento dos 4 pontos citados acima.
+⇒ **Avaliação:** Cumprimento dos 4 pontos citados acima.
