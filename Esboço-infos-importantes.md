@@ -38,7 +38,7 @@ O sistema deve ter no mínimo os seguintes requisitos:
 
 ## Entregas
 
-### Entrega 1: Tema e Descrição do Sistema.
+### [Entrega 1](Entrega-1): Tema e Descrição do Sistema.
 
 Nesta etapa o aluno/equipe deve definir os seguintes tópicos:
 **1. O tema do Sistema:**
@@ -59,18 +59,18 @@ Como entrega, o aluno/equipe deve criar um repositório no GitHub com um Wiki pa
 
 **⇒ Avaliação:**
 
-Qualidade e estrutura da página.
-Organização e Clareza: A página apresenta as informações de forma clara, estruturada e de fácil navegação?
-Divisão de seções: As diferentes seções do projeto (tema, descrição, requisitos técnicos, impacto) estão bem divididas e visíveis?
-Coesão visual: O layout da página é consistente, com bom uso de espaçamento, cabeçalhos e formatação?
-Coerência do conteúdo apresentado.
-Alinhamento com o tema: O conteúdo corresponde ao tema escolhido e ao problema proposto para solução?
-Consistência técnica: Os termos e conceitos técnicos estão coerentes e alinhados com as tecnologias mencionadas?
-Relevância: O conteúdo está focado nos requisitos e objetivos do projeto, evitando informações irrelevantes ou fora do escopo?
-Qualidade e organização do vídeo.
-Clareza da apresentação: O vídeo é claro na apresentação dos pontos principais do sistema, com uma explicação objetiva e fácil de entender?
-Estrutura e fluxo: O vídeo segue uma sequência lógica, apresentando o sistema de maneira organizada e fluente?
-Qualidade técnica: O vídeo tem boa qualidade de áudio e imagem, sem ruídos ou interferências que prejudiquem a compreensão?
+- Qualidade e estrutura da página.
+- - Organização e Clareza: A página apresenta as informações de forma clara, estruturada e de fácil navegação?
+- - Divisão de seções: As diferentes seções do projeto (tema, descrição, requisitos técnicos, impacto) estão bem divididas e visíveis?
+- - Coesão visual: O layout da página é consistente, com bom uso de espaçamento, cabeçalhos e formatação?
+- Coerência do conteúdo apresentado.
+- - Alinhamento com o tema: O conteúdo corresponde ao tema escolhido e ao problema proposto para solução?
+- - Consistência técnica: Os termos e conceitos técnicos estão coerentes e alinhados com as tecnologias mencionadas?
+- - Relevância: O conteúdo está focado nos requisitos e objetivos do projeto, evitando informações irrelevantes ou fora do escopo?
+- Qualidade e organização do vídeo.
+- - Clareza da apresentação: O vídeo é claro na apresentação dos pontos principais do sistema, com uma explicação objetiva e fácil de entender?
+- - Estrutura e fluxo: O vídeo segue uma sequência lógica, apresentando o sistema de maneira organizada e fluente?
+- - Qualidade técnica: O vídeo tem boa qualidade de áudio e imagem, sem ruídos ou interferências que prejudiquem a compreensão?
 
 ATENÇÃO: Todos os membros da equipe devem aparecer no vídeo, alunos que não estiverem no vídeo não receberão a nota da entrega.
 
