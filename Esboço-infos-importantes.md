@@ -74,7 +74,7 @@ Qualidade técnica: O vídeo tem boa qualidade de áudio e imagem, sem ruídos o
 
 ATENÇÃO: Todos os membros da equipe devem aparecer no vídeo, alunos que não estiverem no vídeo não receberão a nota da entrega.
 
-## Entrega 2: Diagrama de Atividades
+### Entrega 2: Diagrama de Atividades
 Diagrama de Atividades é um tipo de diagrama da UML (Unified Modeling Language) utilizado na engenharia de software para modelar o fluxo de atividades de um sistema ou processo. Ele representa a sequência de ações, decisões e interações entre diferentes componentes de um sistema, oferecendo uma visão clara de como tarefas são executadas e como as diferentes atividades estão interconectadas.
 
 
@@ -102,7 +102,7 @@ Clareza da apresentação: O vídeo é claro na apresentação detalhadamente ca
 Estrutura e fluxo: O vídeo segue uma sequência lógica, apresentando os diagramas de maneira organizada e fluente?
 Qualidade técnica: O vídeo tem boa qualidade de áudio e imagem, sem ruídos ou interferências que prejudiquem a compreensão?
 
-## Entrega 3: Modelagem do Banco de Dados
+### Entrega 3: Modelagem do Banco de Dados
 
 Nesta etapa o aluno/equipe deve realizar a modelagem do banco de dados do sistema proposto. O Diagrama Entidade relacionamento, deve conter:
 
@@ -139,7 +139,7 @@ Chaves estrangeiras
 
 Deve ser nomeada com o nome da tabela que referencia no singular, seguido de, seguido da coluna referenciada. Por exemplo, user_id.
 
-## Entrega 4: Sistema
+### Entrega 4: Sistema
 Nesta etapa, a equipe deve entregar o sistema funcional, com todas as suas principais funcionalidades implementadas.
 
 A entrega será dividida em 6 etapas, que incluem:
