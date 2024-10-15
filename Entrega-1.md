@@ -1,8 +1,8 @@
-### [Entrega 1](WikiPage): Tema e Descrição do Sistema.
+Tema e Descrição do Sistema.
 
-Nesta etapa o aluno/equipe deve definir os seguintes tópicos:
 **1. O tema do Sistema:**
 Identifique um problema real que pode ser solucionado por meio de um sistema web. Justifique a escolha do tema, explicando sua relevância e impacto.
+O tema do projeto é o TaTool, ela é uma Ferramenta para registro e controle de agendamentos de sessões de tatuagem. O seu objetivo é trazer um controle maior aos atendimentos marcado, especificando nesses atendimento informações 
 
 **2. Descrição do Sistema:**
 Defina quais serão as funcionalidades principais do sistema. Explique de forma clara o que o sistema irá realizar e como ele ajudará a solucionar o problema identificado.
