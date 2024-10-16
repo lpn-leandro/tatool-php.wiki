@@ -4,7 +4,7 @@ TatooL é a ferramenta que todos os tatuadores necessitavam. Mostre o seu trabal
 
 Projeto idealizado para a matéria de Desenvolvimento de Aplicações Back-End!
 
-## Backlog do Sistema
-- []()
-
 ## Itens da Wiki
+- [1 - Tema e Descrição do Sistema](Tema-e-Descrição-do-Sistema.)
+- [2 - Diagrama de Atividades](#)
+- [4 - Sistema](#)
