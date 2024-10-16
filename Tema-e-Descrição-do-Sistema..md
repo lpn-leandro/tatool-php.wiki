@@ -25,6 +25,8 @@ Cadastro de usuários/Gerenciamento de Perfis:
 ### **3. Impacto Esperado:**
 _Discuta os benefícios que o sistema trará para os usuários e para a organização ou comunidade onde ele será aplicado. Como ele impactará o dia a dia das pessoas envolvidas?_
 
+
+
 Ele ira tornar o agendamento e controle da agenda mais dinâmico, pois hoje tatuadores podem ter agendas muito extensas, onde a mesma pode estar cheia por meses, ou seja, para ter um controle melhor sobre 
 
 ### **4. Requisitos Técnicos:**
