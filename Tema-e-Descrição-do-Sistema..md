@@ -31,4 +31,10 @@ Ele ira tornar o agendamento e controle da agenda mais dinâmico, pois hoje tatu
 
 ### **4. Requisitos Técnicos:**
 
-PHP, Bootstrap, MariaDB
+**PHP** - O PHP será usado com o foco no back-end, com os recursos disponibilizados na sala de aula com o framework desenvolvido dentro da sala de aula no padrão MVC.
+
+**Bootstrap/TailWind/HTML-CSS puro** - Como não é o foco da disciplina o framework front-end, deixei ele para ser escolhido no momento da implementação, onde bootstrap é o conforto, tailwind para testar a técnologia e HTML-CSS puro para não fugir do foco da aplicação.
+
+**MySQL** - Escolhido por ser compatível tanto com o PHP, quanto ao modelo de CRUD
+
+**Docker** - Para facilitar o desenvolvimento em diferentes sistemas, onde caso você tenha o docker instalado, só precisa virtualizar a imagem e começar a desenvolver.
