@@ -3,26 +3,26 @@ Tema e Descrição do Sistema.
 (Apresentação do tema e Descrição do Sistema)[#]
 
 ### **1. O tema do Sistema:**
-_Identifique um problema real que pode ser solucionado por meio de um sistema web. Justifique a escolha do tema, explicando sua relevância e impacto._
 
 O tema do projeto é o TaTool, ela é uma ferramenta para registro e controle de agendamentos de sessões de tatuagem. O tema foi escolhido com o objetivo de solucionar os problemas de comunicação entre cliente e tatuador. Para marcar uma sessão de tatuagem, é um trabalho extenso que envolve as duas entidades se comunicarem uma com a outra manualmente através de texto, e o controle desses agendamentos é feito de forma manual, muitas vezes até por mensagem, o que pode resultar em conflito de agenda, falta de organização e ociosidade por parte do tatuador.
 
 A solução foi trazer uma ferramenta que exerce o controle da agenda do tatuador, onde o permitindo os clientes a marcar sessões sem extensas comunicações, facilitando o fluxo e gestão tanto do cliente como do tatuador.
 
 ### **2. Descrição do Sistema:**
-_Defina quais serão as funcionalidades principais do sistema. Explique de forma clara o que o sistema irá realizar e como ele ajudará a solucionar o problema identificado._
 
-Login: Como serão 3 tipos diferentes de usuários e é um sistema administrativo, será utilizado uma tela de login, onde o usuário pode logar no sistema, ou pode escolher se registrar no sistema
+O TaTool será dividido em entre a área de acesso dos clientes e tatuadores, onde suas permissões e funcionalidades diferem devido as suas funções.
 
-Registro: O usuário possui a possibilidade de registrar na plataforma ou como usuário normal, ou como tatuador, cada formulário ira ser diferente devido aos seus papeis diferentes no sistema.
+**Login** - Haverá uma tela de login, onde os dois tipos de usuários poderão acessar suas áreas.
 
-Home: Tela inicial da aplicação, irá diferenciar para cada tipo de usuário.
+**Registro** - O processo de registro será customizado para os dois perfis:
+**Cliente** - Poderá criar uma conta padrão para agendar sessões e visualizar tatuadores.
+**Tatuador** - Terá um formulário mais completo já que é a entidade principal da aplicação e também para incluir informações como estúdio onde trabalha, estilo de tatuagem, e foto de perfil, entre outros dados.
 
-Agendamentos - O sistema terá um sistema de agendamento, onde no caso usuários podem agendar sessões com o tatuador, porem o tatuador pode ou não aprovar esses agendamentos, ou seja, para uma tarde de um dia, o tatuador pode ter 5 pedidos de agendamento, onde ele pode aprovar 1 ou mais conforme o tempo da sessão, ele pode negar o/os pedidos e ele pode enviar para o usuário novamente uma sugestão de outro horário, onde ele pode aceitar ou não.
+**Home** - Tela inicial da aplicação será dinâmica, diferenciando para cada tipo de usuário. Para o cliente deve exibir sugestões de tatuadores, e para os tatuadores um painel gerencial que exibe o controle dos agendamentos e as solicitações de agendamentos pendentes.
 
-Perfil Tatuador - O perfil do tatuador deve ser o local onde os usuários possam ter todas as informações necessárias sobre ele, como o endereço de atendimento, se pertence a um estúdio e a qual estúdio de tatuagem, caso sim em que sala ele se encontra, Foto de perfil, Imagens de seus trabalhos.
+**Agendamentos** - Clientes podem agendar sessões de tatuagem, selecionando data, horário, local do corpo e o tamanho. O tatuador pode aprovar os pedidos, negar,  ou sugerir um novo horário com base na sua agenda. Organizando assim sua agenda.
 
-Cadastro de usuários/Gerenciamento de Perfis:
+**Perfil Tatuador** - O perfil do tatuador deve ser o local onde as informações necessárias sobre ele devem estar descritas, como o endereço de atendimento, se pertence a um estúdio, foto de perfil, imagens de seus trabalhos e avaliações.
 
 ### **3. Impacto Esperado:**
 Hoje o sistema conta com duas entidades principais, que é o cliente e o tatuador, vamos separar o que é o beneficial de cada entidade:
