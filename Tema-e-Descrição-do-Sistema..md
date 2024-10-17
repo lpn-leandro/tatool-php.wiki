@@ -1,6 +1,4 @@
-Tema e Descrição do Sistema.
-
-(Apresentação do tema e Descrição do Sistema)[#]
+[Vídeo apresentação do tema](https://youtu.be/yhckOQxUh_Y)
 
 ### **1. O tema do Sistema:**
 
@@ -14,9 +12,9 @@ O TaTool será dividido em entre a área de acesso dos clientes e tatuadores, on
 
 **Login** - Haverá uma tela de login, onde os dois tipos de usuários poderão acessar suas áreas.
 
-**Registro** - O processo de registro será customizado para os dois perfis:
-**Cliente** - Poderá criar uma conta padrão para agendar sessões e visualizar tatuadores.
-**Tatuador** - Terá um formulário mais completo já que é a entidade principal da aplicação e também para incluir informações como estúdio onde trabalha, estilo de tatuagem, e foto de perfil, entre outros dados.
+**Registro** - O processo de registro será customizado para os dois perfis
+- **Cliente** - Poderá criar uma conta padrão para agendar sessões e visualizar tatuadores.
+- **Tatuador** - Terá um formulário mais completo já que é a entidade principal da aplicação e também para incluir informações como estúdio onde trabalha, estilo de tatuagem, e foto de perfil, entre outros dados.
 
 **Home** - Tela inicial da aplicação será dinâmica, diferenciando para cada tipo de usuário. Para o cliente deve exibir sugestões de tatuadores, e para os tatuadores um painel gerencial que exibe o controle dos agendamentos e as solicitações de agendamentos pendentes.
 
