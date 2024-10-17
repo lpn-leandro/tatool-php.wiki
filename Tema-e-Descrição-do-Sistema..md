@@ -27,11 +27,11 @@ O TaTool será dividido em entre a área de acesso dos clientes e tatuadores, on
 ### **3. Impacto Esperado:**
 Hoje o sistema conta com duas entidades principais, que é o cliente e o tatuador, vamos separar o que é o beneficial de cada entidade:
 
-1. Clientes
+**1. Clientes**
 - Facilidade no agendamento: Com o foco no agendamento, o tatool torna simples o agendamento, pois só com alguns cliques você tem um agendamento de sessão, onde você consegue descrever e informar quando será a sessão como será.
 - Acesso a novos tatuadores: Consiga visualizar vários tatuadores, vendo os seus trabalhos e escolhendo o estilo que mais combina com você.
 
-2. Tatuadores
+**2. Tatuadores**
 - Organização dos agendamento: Agora será possível o tatuador ter acesso a todos os seus agendamentos, assim tendo controle total dos horário, tendo completo controle do tempo, aprovando ou sugerindo novos horários de forma dinâmica.
 - Visibilidade: Os tatuadores poderão exibir seus trabalhos no perfil, mostrando as suas habilidades e atraindo novos clientes.
 
