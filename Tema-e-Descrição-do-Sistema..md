@@ -44,3 +44,5 @@ Facilitar a comunicação entre cliente e tatuador é a missão da plataforma.
 **MySQL** - Escolhido por ser compatível tanto com o PHP, quanto ao modelo de CRUD
 
 **Docker** - Para facilitar o desenvolvimento em diferentes sistemas, onde caso você tenha o docker instalado, só precisa virtualizar a imagem e começar a desenvolver.
+
+**PHPUnit** - Ferramenta para testes unitários no PHP, permite a criação de testes automatizados, detectando e corrigindo falhas.
