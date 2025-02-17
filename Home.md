@@ -13,4 +13,6 @@ Projeto idealizado para a matéria de Desenvolvimento de Aplicações Back-End!
 - [4.2 - CRUD completo do sistema](4.2.-CRUD-completo-do-sistema)
 - [4.3 - Implementação de uma relação 1xN](4.3.-Implementação-de-uma-relação-1xN)
 - [4.4 - Upload de Imagem](4.4.-Upload-de-Imagem)
+- [4.5 - Implementação de uma relação NxN](4.5.-Implementação-de-uma-relação-NxN)
+- [4.6 - Ajax](4.6.-Ajax)
 - [5 - Membros do Projeto](5.-Membros-do-projeto)
